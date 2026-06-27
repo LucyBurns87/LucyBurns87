@@ -1,9 +1,9 @@
-# Hi there, I'm Lucy Burns! 👋
+🚀 Hi, I'm Lucy Burns
+Property Lawyer → Software Engineer → LegalTech Innovator
 
-## About Me
-I have been a Property Lawyer for 15 years in London and Essex.  I now wish to become a Software Developer.  
- 
-I have completed the Full Stack Software Developer Course with the Learning People/Code Academy.
+💡 About Me
+I’m a Licensed Conveyancer with 16 years’ experience across London & Essex, specialising in new builds, shared ownership, and complex residential transactions.
+Alongside my legal career, I’ve retrained as a Full‑Stack Software Developer and am now focused on building technology that modernises and accelerates the conveyancing process.
  
 The Coding Essentials included the use of HTML and CSS to create, build and style web pages. I have learnt and practiced JavaScript to develop dynamic and interactive webpages that interact with visitors.  I also learnt how to employ user research and design thinking to provide a meaningful web experience with User Interface (UI) and User Experience (UX) Design with wireframes and interactive prototypes. 
  
@@ -15,7 +15,7 @@ I have knowledge of intermediate topics like object-oriented programming, decora
 
 I have also recently completed AI for Programmers/AI concepts and ethical considerations together with NIST RMF for AI Risk Management.
 
-I love building and learning new technologies.
+I love building and learning new technologies.  I am also furthering my knowledge with a Data Analyst Course. 
 
 ## 🛠️ Technologies & Tools
 
@@ -49,7 +49,21 @@ I love building and learning new technologies.
 - Cloud deployment and DevOps practices
 
 ## 💼 Career Transition
-🎯 **From Law to Code** - Leveraging 15 years of analytical thinking, problem-solving, and attention to detail from Property Law into Software Development.
+🎯 **From Law to Code** - Leveraging 16 years of analytical thinking, problem-solving, and attention to detail from Property Law into Software Development.
+
+🌱 Currently Working On
+Your current “Currently Learning” section is good but narrow ().
+Here’s a more powerful version:
+
+Building a Property Listings & Search Platform using React + Django
+
+Creating Python scripts to analyse Land Registry & Rightmove data
+
+Designing Excel dashboards for monthly property market insights
+
+Developing AI agents to support conveyancers with document review
+
+Preparing for CompTIA Data+
 
 ## 💬 Let's Connect
 📍 London & Essex, UK
