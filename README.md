@@ -15,8 +15,7 @@ I have knowledge of intermediate topics like object-oriented programming, decora
 
 I have also recently completed AI for Programmers/AI concepts and ethical considerations together with NIST RMF for AI Risk Management.
 
-I love building and learning new technologies.  I am also furthering my knowledge with a Data Analyst Course. 
-
+I love building and learning new technologies.  
 ## 🛠️ Technologies & Tools
 
 ### Frontend
@@ -48,9 +47,6 @@ I love building and learning new technologies.  I am also furthering my knowledg
 - AI integration in software development
 - Cloud deployment and DevOps practices
 
-## 💼 Career Transition
-🎯 **From Law to Code** - Leveraging 16 years of analytical thinking, problem-solving, and attention to detail from Property Law into Software Development.
-
 🌱 Currently Working On
 Your current “Currently Learning” section is good but narrow ().
 Here’s a more powerful version:
@@ -64,6 +60,11 @@ Designing Excel dashboards for monthly property market insights
 Developing AI agents to support conveyancers with document review
 
 Preparing for CompTIA Data+
+
+
+## 💼 Career Transition
+🎯 **From Law to Code** - Leveraging 16 years of analytical thinking, problem-solving, and attention to detail from Property Law into Software Development.
+
 
 ## 💬 Let's Connect
 📍 London & Essex, UK
