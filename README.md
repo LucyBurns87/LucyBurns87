@@ -48,8 +48,6 @@ I love building and learning new technologies.
 - Cloud deployment and DevOps practices
 
 🌱 Currently Working On
-Your current “Currently Learning” section is good but narrow ().
-Here’s a more powerful version:
 
 Building a Property Listings & Search Platform using React + Django
 
